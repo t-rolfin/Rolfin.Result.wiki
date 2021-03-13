@@ -31,8 +31,6 @@ public Result<T> With(string message);
 
 # How to use
 
-Is not hard to use this library.
-
 To create a result you have plenty of options.
 
 ### One option is constructors:
