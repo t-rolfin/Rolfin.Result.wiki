@@ -84,7 +84,7 @@ Also you can create your own types with the help of `IMetaResult` inferface.
 
 The method `With` is another option to customize your meta result.
 
-Exemples:
+Examples:
 * Return different messages with the same type of MetaResult
 ``` csharp
 var result = Result<CustomModel>.Invalid().With("Different message.");
@@ -105,5 +105,6 @@ var result = Result<CustomModel>.Invalid().With<MyNewError>();
 ``` csharp
 var result = Result<CustomModel>.Invalid().With<MyNewError>("Other message then default one.");
 ```
+**All above examples are available for every static method.**
 
 I hope you enjoy playing with this library.
