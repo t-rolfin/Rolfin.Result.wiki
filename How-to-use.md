@@ -40,10 +40,10 @@ To create a result you have plenty of options.
 ``` csharp
 Result<CustomModel> result = new Result<CustomModel>();
 ```
-This will return a result with "Value" of type `CustomModel`, but this will be null. IsSuccess is setted as `true` and the MetaResult is setted
+This will return a result with "Value" of type `CustomModel`, but this will be null. The property IsSuccess is setted as `true` and the MetaResult is setted
 as [Ok](https://github.com/t-rolfin/Result/blob/main/src/Rolfin.Result/MetaResults/Ok.cs).
 
-* _constructor with parameter_
+* _constructor with one parameter_
 
 ``` csharp
 Result<CustomModel> result = new Result<CustomModel>(new CustomModel())
