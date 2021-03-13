@@ -4,13 +4,13 @@ Before to start to show you how to use this library I wanna to make you comforta
 
 The structure of the _generic version_ contains:
 ``` csharp
-// this contains information about result, like: code, message and the name of the result type
+// contains information about result, like: code, message and the name of the result type
 public IMetaResult MetaResult;
 
-// this is the value you wanna to return, it can be null or any value type or reference type 
+// it's the value you wanna to return, it can be null or any value type or reference type 
 public T Value;
 
-// this will return a bool value that indicates if the result is a success one or not
+// will return a bool value that indicates if the result is a success one or not
 public IsSuccess { get; private set; }
 ```
 
