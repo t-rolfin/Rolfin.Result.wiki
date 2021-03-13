@@ -40,8 +40,8 @@ To create a result you have plenty of options.
 ``` csharp
 Result<CustomModel> result = new Result<CustomModel>();
 ```
-This will return a result with "Value" of type `CustomModel`, but this will be null. IsSuccess is setted as `false` and the MetaResult is setted
-as [NotFound](https://github.com/t-rolfin/Result/blob/main/src/Rolfin.Result/MetaResults/NotFound.cs).
+This will return a result with "Value" of type `CustomModel`, but this will be null. IsSuccess is setted as `true` and the MetaResult is setted
+as [Ok](https://github.com/t-rolfin/Result/blob/main/src/Rolfin.Result/MetaResults/Ok.cs).
 
 * _constructor with parameter_
 
@@ -63,7 +63,7 @@ public static Result<T> Invalid();
 public static Result<T> Invalid(string message);
 public static Result<T> Invalid(T result);
 ```
-The "Success" methods will return a MetaResult of type [Ok](https://github.com/t-rolfin/Result/blob/main/src/Rolfin.Result/MetaResults/Ok.cs), while the "Invalid" methods will return NotFound.
+The "Success" methods will return a MetaResult of type Ok, while the "Invalid" methods will return [NotFound](https://github.com/t-rolfin/Result/blob/main/src/Rolfin.Result/MetaResults/NotFound.cs).
 
 # Customize the "MetaResult"
 
